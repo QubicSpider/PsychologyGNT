@@ -1,0 +1,54 @@
+## Build results
+[Bb]in/
+[Oo]bj/
+
+## Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## Rider
+.idea/
+
+## VS Code
+.vscode/
+
+## Publish output
+publish/
+
+## Logs
+*.log
+
+## NuGet
+*.nupkg
+packages/
+
+## ASP.NET Scaffolding
+ScaffoldingReadMe.txt
+
+## User secrets
+secrets.json
+
+## Azure
+.publishsettings
+
+## Node
+node_modules/
+
+## Generated files
+wwwroot/lib/
+
+## OS files
+.DS_Store
+Thumbs.db
+
+## Test Results
+TestResults/
+
+## Coverage
+coverage/
+
+## App settings overrides
+appsettings.Development.json
