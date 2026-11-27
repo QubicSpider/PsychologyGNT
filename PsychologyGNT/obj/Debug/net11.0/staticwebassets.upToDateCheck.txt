@@ -1,5 +1,7 @@
-wwwroot\css\site.css
 wwwroot\favicon.ico
+wwwroot\Images\pexels-julia-m-cameron-8841520.jpg
+wwwroot\Images\pexels-shvets-production-7176317.jpg
+wwwroot\Images\pexels-silverkblack-23496502.jpg
 wwwroot\js\site.js
 wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css
 wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css.map
@@ -61,7 +63,8 @@ wwwroot\lib\jquery\dist\jquery.slim.js
 wwwroot\lib\jquery\dist\jquery.slim.min.js
 wwwroot\lib\jquery\dist\jquery.slim.min.map
 wwwroot\lib\jquery\LICENSE.txt
-D:\Git\QubicSpider\PsychologyGNT\PsychologyGNT\wwwroot\css\site.css
+wwwroot\css\OriginalTheme.css
+wwwroot\css\site.css
 D:\Git\QubicSpider\PsychologyGNT\PsychologyGNT\wwwroot\favicon.ico
 D:\Git\QubicSpider\PsychologyGNT\PsychologyGNT\wwwroot\js\site.js
 D:\Git\QubicSpider\PsychologyGNT\PsychologyGNT\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css
@@ -123,3 +126,5 @@ D:\Git\QubicSpider\PsychologyGNT\PsychologyGNT\wwwroot\lib\jquery\dist\jquery.sl
 D:\Git\QubicSpider\PsychologyGNT\PsychologyGNT\wwwroot\lib\jquery\dist\jquery.slim.min.js
 D:\Git\QubicSpider\PsychologyGNT\PsychologyGNT\wwwroot\lib\jquery\dist\jquery.slim.min.map
 D:\Git\QubicSpider\PsychologyGNT\PsychologyGNT\wwwroot\lib\jquery\LICENSE.txt
+D:\Git\QubicSpider\PsychologyGNT\PsychologyGNT\wwwroot\css\OriginalTheme.css
+D:\Git\QubicSpider\PsychologyGNT\PsychologyGNT\wwwroot\css\site.css

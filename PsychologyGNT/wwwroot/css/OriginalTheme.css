@@ -1,0 +1,76 @@
+﻿:root {
+	--home-title-top: 60px;
+	--home-title-left: 0;
+	--home-title-z-index: 1;
+	--home-title-width: 100%;
+	--home-title-margin: 0;
+	--home-title-padding: 0.25em 0.5em;
+	--home-title-transform: translatex(-20%);
+	--home-title-color: white;
+	--home-title-background: linear-gradient(to right, #102746, #244c78 70%, transparent);
+	--home-title-fade-gray: 128 128 128;
+	--home-title-fade-start-opacity: 1;
+	--home-title-fade-end-opacity: 0;
+	--home-title-fade-duration: 450ms;
+	--home-title-fade-timing: ease-out;
+
+	--home-hero-title-top: 60px;
+	--home-hero-title-left: 0;
+	--home-hero-title-z-index: 1;
+	--home-hero-title-width: 100%;
+	--home-hero-title-margin: 0;
+	--home-hero-title-padding: 0.25em 0.5em;
+	--home-hero-title-transform: none;
+	--home-hero-title-text-align: right;
+	--home-hero-title-color: white;
+	--home-hero-title-background: linear-gradient(to left, #b94e00, #e87500 70%, transparent);
+	--home-hero-title-fade-gray: 128 128 128;
+	--home-hero-title-fade-start-opacity: 1;
+	--home-hero-title-fade-end-opacity: 0;
+	--home-hero-title-fade-duration: 450ms;
+	--home-hero-title-fade-timing: ease-out;
+
+	--home-hero-image-width: 100%;
+	--home-hero-image-height: auto;
+	--home-hero-image-edge-fade-width: 15%;
+	--home-hero-image-fade-duration: 450ms;
+	--home-hero-image-fade-timing: ease-out;
+	--home-hero-image-fade-fill: both;
+	--home-hero-image-fade-start-opacity: 0;
+	--home-hero-image-fade-end-opacity: 1;
+
+	--home-hero-image-text-width: 25%;
+	--home-hero-image-text-left: 8%;
+	--home-hero-image-text-bottom: 10%;
+	--home-hero-image-text-padding: 0.5rem;
+	--home-hero-image-text-color: #fff;
+	--home-hero-image-text-background: rgba(22, 29, 43, 0.85);
+	--home-hero-image-featured-text-weight: bold;
+	--home-hero-image-featured-text-gap: 5px;
+
+	--home-hero-image-summary-font-size: 0.875rem;
+	--home-hero-image-summary-background: rgba(22, 29, 43, 0.85);
+
+	--home-hero-image-overlay-mobile-width: 84%;
+
+	--page-min-height: 100%;
+	--page-display: flex;
+	--page-flex-direction: column;
+	--page-height: 100vh;
+	--page-content-flex: 1 0 auto;
+	--page-background: #161d2b;
+
+	--navbar-background: #f8e8d8;
+	--navbar-sticky-position: sticky;
+	--navbar-sticky-top: 0;
+	--navbar-sticky-z-index: 1030;
+
+	--footer-display: flex;
+	--footer-flex-shrink: 0;
+	--footer-align-items: center;
+	--footer-width: 100%;
+	--footer-height: 60px;
+	--footer-font-size: 12px;
+	--footer-text-color: #f5f5f5;
+	--footer-white-space: nowrap;
+}

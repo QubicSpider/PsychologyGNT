@@ -66,7 +66,6 @@ D:\Git\QubicSpider\PsychologyGNT\PsychologyGNT\obj\Debug\net11.0\scopedcss\bundl
 D:\Git\QubicSpider\PsychologyGNT\PsychologyGNT\obj\Debug\net11.0\scopedcss\projectbundle\PsychologyGNT.bundle.scp.css
 D:\Git\QubicSpider\PsychologyGNT\PsychologyGNT\obj\Debug\net11.0\compressed\tik52q67z0-{0}-tchfgznwy8-tchfgznwy8.gz
 D:\Git\QubicSpider\PsychologyGNT\PsychologyGNT\obj\Debug\net11.0\compressed\8babyvs9pn-{0}-2p4n5qhiwh-2p4n5qhiwh.gz
-D:\Git\QubicSpider\PsychologyGNT\PsychologyGNT\obj\Debug\net11.0\compressed\ylhjjqxk8y-{0}-gmtxue3pxl-gmtxue3pxl.gz
 D:\Git\QubicSpider\PsychologyGNT\PsychologyGNT\obj\Debug\net11.0\compressed\mxqwc72hnf-{0}-61n19gt1b8-61n19gt1b8.gz
 D:\Git\QubicSpider\PsychologyGNT\PsychologyGNT\obj\Debug\net11.0\compressed\831ck1xnae-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
 D:\Git\QubicSpider\PsychologyGNT\PsychologyGNT\obj\Debug\net11.0\compressed\xtwpqigzzk-{0}-m63nr5e1wm-m63nr5e1wm.gz
@@ -130,8 +129,6 @@ D:\Git\QubicSpider\PsychologyGNT\PsychologyGNT\obj\Debug\net11.0\compressed\7zlq
 D:\Git\QubicSpider\PsychologyGNT\PsychologyGNT\obj\Debug\net11.0\compressed\9uwnqgmmtw-{0}-mlv21k5csn-mlv21k5csn.gz
 D:\Git\QubicSpider\PsychologyGNT\PsychologyGNT\obj\Debug\net11.0\compressed\u3hxpl44ut-{0}-v1vy2to33n-v1vy2to33n.gz
 D:\Git\QubicSpider\PsychologyGNT\PsychologyGNT\obj\Debug\net11.0\compressed\eeq5vyazb6-{0}-ysew0n4kjn-ysew0n4kjn.gz
-D:\Git\QubicSpider\PsychologyGNT\PsychologyGNT\obj\Debug\net11.0\compressed\dz5gdf8tor-{0}-z9cncdip7z-z9cncdip7z.gz
-D:\Git\QubicSpider\PsychologyGNT\PsychologyGNT\obj\Debug\net11.0\compressed\k90d8wf54f-{0}-z9cncdip7z-z9cncdip7z.gz
 D:\Git\QubicSpider\PsychologyGNT\PsychologyGNT\obj\Debug\net11.0\staticwebassets.build.json
 D:\Git\QubicSpider\PsychologyGNT\PsychologyGNT\obj\Debug\net11.0\staticwebassets.build.json.cache
 D:\Git\QubicSpider\PsychologyGNT\PsychologyGNT\obj\Debug\net11.0\staticwebassets.development.json
@@ -144,3 +141,8 @@ D:\Git\QubicSpider\PsychologyGNT\PsychologyGNT\obj\Debug\net11.0\refint\Psycholo
 D:\Git\QubicSpider\PsychologyGNT\PsychologyGNT\obj\Debug\net11.0\PsychologyGNT.pdb
 D:\Git\QubicSpider\PsychologyGNT\PsychologyGNT\obj\Debug\net11.0\PsychologyGNT.genruntimeconfig.cache
 D:\Git\QubicSpider\PsychologyGNT\PsychologyGNT\obj\Debug\net11.0\ref\PsychologyGNT.dll
+D:\Git\QubicSpider\PsychologyGNT\PsychologyGNT\obj\Debug\net11.0\PsychologyGNT.sourcelink.json
+D:\Git\QubicSpider\PsychologyGNT\PsychologyGNT\obj\Debug\net11.0\compressed\dz5gdf8tor-{0}-jkb82e0dq2-jkb82e0dq2.gz
+D:\Git\QubicSpider\PsychologyGNT\PsychologyGNT\obj\Debug\net11.0\compressed\k90d8wf54f-{0}-jkb82e0dq2-jkb82e0dq2.gz
+D:\Git\QubicSpider\PsychologyGNT\PsychologyGNT\obj\Debug\net11.0\compressed\ffhrp9gnfy-{0}-zsxxdxuyeg-zsxxdxuyeg.gz
+D:\Git\QubicSpider\PsychologyGNT\PsychologyGNT\obj\Debug\net11.0\compressed\ylhjjqxk8y-{0}-kvlql2i6o1-kvlql2i6o1.gz
