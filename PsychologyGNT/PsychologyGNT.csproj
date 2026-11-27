@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UserSecretsId>aspnet-PsychologyGNT-7bb9b196-88c6-432e-9221-f326b573ae41</UserSecretsId>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="11.0.0" NoWarn="NU1605" />
+    <PackageReference Include="Microsoft.AspNetCore.Authentication.OpenIdConnect" Version="11.0.0" NoWarn="NU1605" />
+    <PackageReference Include="Microsoft.Identity.Web" Version="4.15.1" />
+    <PackageReference Include="Microsoft.Identity.Web.UI" Version="4.15.1" />
+    <PackageReference Include="Microsoft.Identity.Web.DownstreamApi" Version="3.15.1" />
+  </ItemGroup>
+
+</Project>
