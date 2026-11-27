@@ -15,7 +15,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("PsychologyGNT")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ed24ae7f30b6e45846c55f2b732c70969d0e39a0")]
 [assembly: System.Reflection.AssemblyProductAttribute("PsychologyGNT")]
 [assembly: System.Reflection.AssemblyTitleAttribute("PsychologyGNT")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
