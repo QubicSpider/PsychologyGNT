@@ -1,4 +1,5 @@
-﻿<!DOCTYPE html>
+﻿@using System.Reflection
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="utf-8" />
@@ -24,6 +25,9 @@
                             <a class="nav-link text-dark" asp-area="" asp-controller="Home" asp-action="Index">Inicio</a>
                         </li>
                         <li class="nav-item">
+                            <a class="nav-link text-dark" asp-area="" asp-controller="Home" asp-action="TherapyTypes">Tipos de Terapia</a>
+                        </li>
+                        <li class="nav-item">
                             <a class="nav-link text-dark" asp-area="" asp-controller="Home" asp-action="About">Acerca de</a>
                         </li>
                         <li class="nav-item">
@@ -43,7 +47,21 @@
 
     <footer class="border-top footer">
         <div class="container">
-            &copy; 2026 - Gwendoline Navarrete Torres - <a asp-area="" asp-controller="Home" asp-action="Privacy">Privacidad</a>
+            @{
+                var version = typeof(Program).Assembly
+                    .GetCustomAttribute<AssemblyInformationalVersionAttribute>()
+                    ?.InformationalVersion;
+
+                var parts = version?.Split('+');
+                var buildVersion = parts?[0];
+                var commit = parts?.Length > 1
+                    ? parts[1][..Math.Min(7, parts[1].Length)]
+                    : "";
+            }
+
+            <span>Ver @buildVersion (@commit)</span>
+
+            &copy; 2026 - Gwendoline Navarrete Torres
         </div>
     </footer>
     <script src="~/lib/jquery/dist/jquery.min.js"></script>

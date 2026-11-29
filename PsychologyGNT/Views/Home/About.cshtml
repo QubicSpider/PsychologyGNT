@@ -1,5 +1,21 @@
 ﻿@*
-    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+	For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
 *@
 @{
+	var imagePath = Url.Content("~/images/IMG_6500.jpg");
 }
+
+<div class="about-hero text-center">
+	<h1 class="about-title display-4">Gwendoline Navarrete Torres</h1>
+
+	<div class="about-image-container">
+		<div class="about-image-frame">
+			<img class="about-image-smear" src="@imagePath" alt="" aria-hidden="true" />
+			<img class="about-image" src="@imagePath" />
+		</div>
+		<div class="about-image-overlay">
+			<div class="about-image-text about-image-text-featured">Licenciada en Psicología Familiar</div>
+			<div class="about-image-summary">Cedula Professional 0000000</div>
+		</div>
+	</div>
+</div>

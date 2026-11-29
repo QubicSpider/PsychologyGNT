@@ -5,7 +5,8 @@
 	--home-title-width: 100%;
 	--home-title-margin: 0;
 	--home-title-padding: 0.25em 0.5em;
-	--home-title-transform: translatex(-20%);
+	--home-title-transform: none;
+	--home-title-overflow-wrap: anywhere;
 	--home-title-color: white;
 	--home-title-background: linear-gradient(to right, #102746, #244c78 70%, transparent);
 	--home-title-fade-gray: 128 128 128;
@@ -52,6 +53,57 @@
 	--home-hero-image-summary-background: rgba(22, 29, 43, 0.85);
 
 	--home-hero-image-overlay-mobile-width: 84%;
+	--therapy-types-overlay-top: 10%;
+	--therapy-types-overlays-width: 84%;
+	--therapy-types-overlays-gap: 1rem;
+	--therapy-types-overlay-background: rgba(22, 29, 43, 0.94);
+	--therapy-types-overlay-z-index: 1;
+	--therapy-types-list-indent: 1.25rem;
+	--therapy-types-list-item-gap: 0.4rem;
+	--therapy-types-list-child-gap: 0.2rem;
+	--therapy-types-list-parent-weight: 600;
+	--therapy-types-list-child-weight: 400;
+
+	--about-title-top: 60px;
+	--about-title-left: 10px;
+	--about-title-z-index: 1;
+	--about-title-width: 100%;
+	--about-title-margin: 0;
+	--about-title-padding: 0.25em 0.5em;
+	--about-title-transform: none;
+	--about-title-overflow-wrap: anywhere;
+	--about-title-color: white;
+	--about-title-background: linear-gradient(to right, #102746, #244c78 70%, transparent);
+	--about-title-fade-gray: 128 128 128;
+	--about-title-fade-start-opacity: 1;
+	--about-title-fade-end-opacity: 0;
+	--about-title-fade-duration: 450ms;
+	--about-title-fade-timing: ease-out;
+
+	--about-image-width: auto;
+	--about-image-max-width: 300px;
+	--about-image-height: auto;
+	--about-image-smear-width: 200%;
+	--about-image-smear-shift: -35%;
+	--about-image-smear-blur: 20px;
+	--about-image-smear-opacity: 0.65;
+	--about-image-edge-fade-width: 15%;
+	--about-image-fade-duration: 450ms;
+	--about-image-fade-timing: ease-out;
+	--about-image-fade-fill: both;
+	--about-image-fade-start-opacity: 0;
+	--about-image-fade-end-opacity: 1;
+	--about-image-text-width: 25%;
+	--about-image-text-left: 8%;
+	--about-image-text-bottom: 10%;
+	--about-image-text-padding: 0.5rem;
+	--about-image-text-color: #fff;
+	--about-image-text-background: rgba(22, 29, 43, 0.85);
+	--about-image-featured-text-weight: bold;
+	--about-image-featured-text-gap: 5px;
+	--about-image-summary-font-size: 0.875rem;
+	--about-image-summary-background: rgba(22, 29, 43, 0.85);
+	--about-image-overlay-mobile-width: 84%;
 
 	--page-min-height: 100%;
 	--page-display: flex;
@@ -59,8 +111,15 @@
 	--page-height: 100vh;
 	--page-content-flex: 1 0 auto;
 	--page-background: #161d2b;
+	--privacy-text-color: #fff;
 
 	--navbar-background: #f8e8d8;
+	--navbar-item-background-odd: #e7c5a5;
+	--navbar-item-background-even: #d7ae8a;
+	--navbar-item-angle: -15deg;
+	--navbar-item-horizontal-padding: 1rem;
+	--navbar-item-edge-inset: 0.4rem;
+	--navbar-item-hover-brightness: 1.08;
 	--navbar-sticky-position: sticky;
 	--navbar-sticky-top: 0;
 	--navbar-sticky-z-index: 1030;
@@ -70,7 +129,8 @@
 	--footer-align-items: center;
 	--footer-width: 100%;
 	--footer-height: 60px;
-	--footer-font-size: 12px;
+	--footer-font-size: 10px;
 	--footer-text-color: #f5f5f5;
+	--footer-text-align: right;
 	--footer-white-space: nowrap;
 }
