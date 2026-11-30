@@ -1,10 +1,28 @@
 ﻿@{
-    ViewData["Title"] = "Inicio";
+	ViewData["Title"] = "Inicio";
+	var imagePath = Url.Content("~/images/IMG_6500.jpg");
 }
 
-<div class="home-hero text-center">
-	<h1 class="home-title display-4">Gwendoline Navarrete Torres</h1>
 
+<div class="home-profile text-center">
+	<h1 class="home-profile-title display-4">Gwendoline Navarrete Torres</h1>
+
+	<div class="home-profile-image-container">
+		<div class="home-profile-image-frame">
+			<img class="home-profile-image-smear" src="@imagePath" alt="" aria-hidden="true" />
+			<img class="home-profile-image" src="@imagePath" />
+		</div>
+		<div class="home-profile-image-overlay">
+			<div class="home-profile-image-text home-profile-image-text-featured">Licenciada en Psicología Familiar</div>
+			<div class="home-profile-image-summary">Cedula Professional 0000000</div>
+		</div>
+	</div>
+</div>
+
+
+<div class="home-hero text-center">
+
+	<h1 class="home-hero-title display-6">Atención Psicológica Profesional</h1>
 	<div class="home-hero-image-container">
 		<img class="home-hero-image" src="~/images/pexels-silverkblack-23496502.jpg"/>
 		<div class="home-hero-image-overlay">
@@ -12,7 +30,8 @@
 			<div class="home-hero-image-summary">Un espacio para mejorar la comunicación y fortalecer la relación.</div>
 		</div>
 	</div>
-	<h1 class="home-hero-title display-4">Atención Psicológica Profesional</h1>
+
+	<h1 class="home-hero-title display-6">Atención Confidencial</h1>
 	<div class="home-hero-image-container">
 		<img class="home-hero-image" src="~/Images/pexels-julia-m-cameron-8841520.jpg" />
 		<div class="home-hero-image-overlay">
@@ -20,7 +39,8 @@
 			<div class="home-hero-image-summary">Apoyo para fortalecer los vínculos y la comunicación familiar.</div>
 		</div>
 	</div>
-	<h1 class="home-hero-title display-4">Atención Confidencial</h1>
+	
+	<h1 class="home-hero-title display-6">Atención Personalizada</h1>
 	<div class="home-hero-image-container">
 		<img class="home-hero-image" src="~/Images/pexels-shvets-production-7176317.jpg" />
 		<div class="home-hero-image-overlay">
