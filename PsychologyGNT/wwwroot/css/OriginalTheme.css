@@ -111,9 +111,10 @@
 	--home-profile-title-color: white;
 	--home-profile-title-background: linear-gradient(to right, #102746, #244c78 70%, transparent);
 	--home-profile-title-overflow-wrap: anywhere;
+
 	--home-profile-image-alignment: right;
 	--home-profile-image-width: auto;
-	--home-profile-image-max-width: 150px;
+	--home-profile-image-max-width: 280px;
 	--home-profile-image-height: auto;
 	--home-profile-image-smear-width: 200%;
 	--home-profile-image-smear-shift: -35%;

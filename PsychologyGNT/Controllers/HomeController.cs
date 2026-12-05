@@ -37,5 +37,10 @@ namespace PsychologyGNT.Controllers
 		{
 			return View();
 		}
+
+		public IActionResult Schedule()
+		{
+			return View();
+		}
 	}
 }
