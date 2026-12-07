@@ -7,6 +7,18 @@
       "RelativeMoniker": "D:0:0:{3E40350F-26BC-6880-71BF-2FE9B6D92F2D}|PsychologyGNT\\PsychologyGNT.csproj|solutionrelative:psychologygnt\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{3E40350F-26BC-6880-71BF-2FE9B6D92F2D}|PsychologyGNT\\PsychologyGNT.csproj|d:\\git\\qubicspider\\psychologygnt\\psychologygnt\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{3E40350F-26BC-6880-71BF-2FE9B6D92F2D}|PsychologyGNT\\PsychologyGNT.csproj|solutionrelative:psychologygnt\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E40350F-26BC-6880-71BF-2FE9B6D92F2D}|PsychologyGNT\\PsychologyGNT.csproj|d:\\git\\qubicspider\\psychologygnt\\psychologygnt\\wwwroot\\css\\originaltheme.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{3E40350F-26BC-6880-71BF-2FE9B6D92F2D}|PsychologyGNT\\PsychologyGNT.csproj|solutionrelative:psychologygnt\\wwwroot\\css\\originaltheme.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E40350F-26BC-6880-71BF-2FE9B6D92F2D}|PsychologyGNT\\PsychologyGNT.csproj|d:\\git\\qubicspider\\psychologygnt\\psychologygnt\\views\\shared\\_layout.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{3E40350F-26BC-6880-71BF-2FE9B6D92F2D}|PsychologyGNT\\PsychologyGNT.csproj|solutionrelative:psychologygnt\\views\\shared\\_layout.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{3E40350F-26BC-6880-71BF-2FE9B6D92F2D}|PsychologyGNT\\PsychologyGNT.csproj|d:\\git\\qubicspider\\psychologygnt\\psychologygnt\\views\\home\\schedule.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{3E40350F-26BC-6880-71BF-2FE9B6D92F2D}|PsychologyGNT\\PsychologyGNT.csproj|solutionrelative:psychologygnt\\views\\home\\schedule.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
@@ -27,14 +39,6 @@
       "RelativeMoniker": "D:0:0:{3E40350F-26BC-6880-71BF-2FE9B6D92F2D}|PsychologyGNT\\PsychologyGNT.csproj|solutionrelative:psychologygnt\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{3E40350F-26BC-6880-71BF-2FE9B6D92F2D}|PsychologyGNT\\PsychologyGNT.csproj|d:\\git\\qubicspider\\psychologygnt\\psychologygnt\\wwwroot\\css\\originaltheme.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
-      "RelativeMoniker": "D:0:0:{3E40350F-26BC-6880-71BF-2FE9B6D92F2D}|PsychologyGNT\\PsychologyGNT.csproj|solutionrelative:psychologygnt\\wwwroot\\css\\originaltheme.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3E40350F-26BC-6880-71BF-2FE9B6D92F2D}|PsychologyGNT\\PsychologyGNT.csproj|d:\\git\\qubicspider\\psychologygnt\\psychologygnt\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
-      "RelativeMoniker": "D:0:0:{3E40350F-26BC-6880-71BF-2FE9B6D92F2D}|PsychologyGNT\\PsychologyGNT.csproj|solutionrelative:psychologygnt\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{3E40350F-26BC-6880-71BF-2FE9B6D92F2D}|PsychologyGNT\\PsychologyGNT.csproj|d:\\git\\qubicspider\\psychologygnt\\psychologygnt\\views\\home\\therapytypes.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{3E40350F-26BC-6880-71BF-2FE9B6D92F2D}|PsychologyGNT\\PsychologyGNT.csproj|solutionrelative:psychologygnt\\views\\home\\therapytypes.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
@@ -45,6 +49,10 @@
     {
       "AbsoluteMoniker": "D:0:0:{3E40350F-26BC-6880-71BF-2FE9B6D92F2D}|PsychologyGNT\\PsychologyGNT.csproj|d:\\git\\qubicspider\\psychologygnt\\psychologygnt\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{3E40350F-26BC-6880-71BF-2FE9B6D92F2D}|PsychologyGNT\\PsychologyGNT.csproj|solutionrelative:psychologygnt\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Git\\QubicSpider\\PsychologyGNT\\.browserslistrc||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:.browserslistrc||{8B382828-6202-11D1-8870-0000F87579D2}"
     }
   ],
   "DocumentGroupContainers": [
@@ -54,7 +62,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 100,
+          "SelectedChildIndex": 102,
           "Children": [
             {
               "$type": "Bookmark",
@@ -449,18 +457,46 @@
               "Name": "ST:132:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
             },
             {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": ".browserslistrc",
+              "DocumentMoniker": "D:\\Git\\QubicSpider\\PsychologyGNT\\.browserslistrc",
+              "RelativeDocumentMoniker": ".browserslistrc",
+              "ToolTip": "D:\\Git\\QubicSpider\\PsychologyGNT\\.browserslistrc",
+              "RelativeToolTip": ".browserslistrc",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-12-06T21:26:45.429Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "_Layout.cshtml.css",
+              "DocumentMoniker": "D:\\Git\\QubicSpider\\PsychologyGNT\\PsychologyGNT\\Views\\Shared\\_Layout.cshtml.css",
+              "RelativeDocumentMoniker": "PsychologyGNT\\Views\\Shared\\_Layout.cshtml.css",
+              "ToolTip": "D:\\Git\\QubicSpider\\PsychologyGNT\\PsychologyGNT\\Views\\Shared\\_Layout.cshtml.css",
+              "RelativeToolTip": "PsychologyGNT\\Views\\Shared\\_Layout.cshtml.css",
+              "ViewState": "AgIAABMAAAAAAAAAAAAjwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-12-06T20:56:03.381Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
               "$type": "Bookmark",
               "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 4,
               "Title": "Schedule.cshtml",
               "DocumentMoniker": "D:\\Git\\QubicSpider\\PsychologyGNT\\PsychologyGNT\\Views\\Home\\Schedule.cshtml",
               "RelativeDocumentMoniker": "PsychologyGNT\\Views\\Home\\Schedule.cshtml",
               "ToolTip": "D:\\Git\\QubicSpider\\PsychologyGNT\\PsychologyGNT\\Views\\Home\\Schedule.cshtml",
               "RelativeToolTip": "PsychologyGNT\\Views\\Home\\Schedule.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAWAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAvAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-12-05T21:08:32.456Z",
               "EditorCaption": "",
@@ -474,15 +510,15 @@
               "RelativeDocumentMoniker": "PsychologyGNT\\Views\\Home\\Index.cshtml",
               "ToolTip": "D:\\Git\\QubicSpider\\PsychologyGNT\\PsychologyGNT\\Views\\Home\\Index.cshtml",
               "RelativeToolTip": "PsychologyGNT\\Views\\Home\\Index.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-28T23:23:41.047Z",
+              "WhenOpened": "2026-12-02T10:16:06.751Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 5,
               "Title": "About.cshtml",
               "DocumentMoniker": "D:\\Git\\QubicSpider\\PsychologyGNT\\PsychologyGNT\\Views\\Home\\About.cshtml",
               "RelativeDocumentMoniker": "PsychologyGNT\\Views\\Home\\About.cshtml",
@@ -496,7 +532,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 9,
               "Title": "TherapyTypes.cshtml",
               "DocumentMoniker": "D:\\Git\\QubicSpider\\PsychologyGNT\\PsychologyGNT\\Views\\Home\\TherapyTypes.cshtml",
               "RelativeDocumentMoniker": "PsychologyGNT\\Views\\Home\\TherapyTypes.cshtml",
@@ -510,7 +546,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 10,
               "Title": "Error.cshtml",
               "DocumentMoniker": "D:\\Git\\QubicSpider\\PsychologyGNT\\PsychologyGNT\\Views\\Shared\\Error.cshtml",
               "RelativeDocumentMoniker": "PsychologyGNT\\Views\\Shared\\Error.cshtml",
@@ -523,7 +559,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 7,
               "Title": "_Layout.cshtml",
               "DocumentMoniker": "D:\\Git\\QubicSpider\\PsychologyGNT\\PsychologyGNT\\Views\\Shared\\_Layout.cshtml",
               "RelativeDocumentMoniker": "PsychologyGNT\\Views\\Shared\\_Layout.cshtml",
@@ -537,13 +573,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 2,
               "Title": "OriginalTheme.css",
               "DocumentMoniker": "D:\\Git\\QubicSpider\\PsychologyGNT\\PsychologyGNT\\wwwroot\\css\\OriginalTheme.css",
               "RelativeDocumentMoniker": "PsychologyGNT\\wwwroot\\css\\OriginalTheme.css",
               "ToolTip": "D:\\Git\\QubicSpider\\PsychologyGNT\\PsychologyGNT\\wwwroot\\css\\OriginalTheme.css",
               "RelativeToolTip": "PsychologyGNT\\wwwroot\\css\\OriginalTheme.css",
-              "ViewState": "AgIAAGMAAAAAAAAAAAAewHQAAAAjAAAAAAAAAA==",
+              "ViewState": "AgIAABoAAAAAAAAAAAAjwB4AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
               "WhenOpened": "2026-11-27T20:16:07.761Z",
               "EditorCaption": "",
@@ -551,13 +587,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 1,
               "Title": "site.css",
               "DocumentMoniker": "D:\\Git\\QubicSpider\\PsychologyGNT\\PsychologyGNT\\wwwroot\\css\\site.css",
               "RelativeDocumentMoniker": "PsychologyGNT\\wwwroot\\css\\site.css",
               "ToolTip": "D:\\Git\\QubicSpider\\PsychologyGNT\\PsychologyGNT\\wwwroot\\css\\site.css",
               "RelativeToolTip": "PsychologyGNT\\wwwroot\\css\\site.css",
-              "ViewState": "AgIAAJkBAAAAAAAAAAAewLkBAAAfAAAAAAAAAA==",
+              "ViewState": "AgIAAIAAAAAAAAAAAAAjwJYAAAAQAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
               "WhenOpened": "2026-11-27T20:14:28.756Z",
               "EditorCaption": "",
@@ -565,7 +601,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 8,
               "Title": "Privacy.cshtml",
               "DocumentMoniker": "D:\\Git\\QubicSpider\\PsychologyGNT\\PsychologyGNT\\Views\\Home\\Privacy.cshtml",
               "RelativeDocumentMoniker": "PsychologyGNT\\Views\\Home\\Privacy.cshtml",
@@ -579,7 +615,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 6,
               "Title": "HomeController.cs",
               "DocumentMoniker": "D:\\Git\\QubicSpider\\PsychologyGNT\\PsychologyGNT\\Controllers\\HomeController.cs",
               "RelativeDocumentMoniker": "PsychologyGNT\\Controllers\\HomeController.cs",
@@ -593,7 +629,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 11,
               "Title": "Program.cs",
               "DocumentMoniker": "D:\\Git\\QubicSpider\\PsychologyGNT\\PsychologyGNT\\Program.cs",
               "RelativeDocumentMoniker": "PsychologyGNT\\Program.cs",

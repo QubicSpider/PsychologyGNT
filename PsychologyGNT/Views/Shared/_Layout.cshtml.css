@@ -42,11 +42,11 @@ button.accept-policy {
 }
 
 .footer {
-  display: var(--footer-display);
-  flex-shrink: var(--footer-flex-shrink);
-  align-items: var(--footer-align-items);
-  width: var(--footer-width);
-  height: var(--footer-height);
-  font-size: var(--footer-font-size);
-  white-space: var(--footer-white-space);
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  width: 100%;
+  height: 60px;
+  font-size: 10px;
+  white-space: nowrap;
 }
